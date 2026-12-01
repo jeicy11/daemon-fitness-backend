@@ -26,7 +26,7 @@ export class ReportesService {
       doc.on('end', () => resolve(Buffer.concat(chunks)));
       doc.on('error', reject);
 
-      doc.fontSize(18).text('Panadería El Croissant', { align: 'center' });
+      doc.fontSize(18).text('Daemon Fitness', { align: 'center' });
       doc.fontSize(12).text('Reporte de inventario', { align: 'center' });
       doc.moveDown();
       doc.fontSize(9).text(`Generado: ${new Date().toLocaleString('es-BO')}`, {

@@ -1,7 +1,7 @@
 🏋️ DAEMON FITNESS | BACKEND
 🎓 Información académica
 
-Materia	TAW-251e Desarrollo WEB Backend
+Materia	TAW-251 Desarrollo WEB Backend
 
 Detalle	Información
 

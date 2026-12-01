@@ -1,3 +1,66 @@
+🏋️ DAEMON FITNESS | BACKEND
+
+<p align="center">
+<img src="https://img.shields.io/badge/BACKEND-API%20REST-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Estado-Finalizado-success?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Proyecto-Académico-7C3AED?style=for-the-badge" />
+</p>
+
+📌 Descripción
+
+Daemon Fitness Backend es el componente encargado de gestionar la lógica del sistema, el procesamiento de información, la autenticación de usuarios y la administración de los recursos de la aplicación.
+
+Proporciona los servicios necesarios para conectar el frontend con la base de datos mediante una API.
+
+⚙️ Funcionalidades
+🔐 Autenticación y gestión de usuarios.
+👥 Administración de usuarios y roles.
+🏋️ Gestión de equipamiento fitness.
+📁 Administración de categorías.
+💳 Gestión de créditos.
+🔄 Comunicación mediante API REST.
+🛠️ Tecnologías utilizadas
+
+<!-- Personalizar según las tecnologías reales del proyecto -->
+
+Node.js
+Express
+Base de datos: [Indicar motor utilizado]
+API REST
+[Indicar otras dependencias utilizadas]
+🚀 Instalación y ejecución
+Clonar el repositorio:
+bash
+git clone https://github.com/jeicy11/daemon-fitness-backend.git
+
+Ingresar al proyecto:
+bash
+cd daemon-fitness-backend
+
+Instalar dependencias:
+bash
+npm install
+
+Configurar las variables de entorno en el archivo .env.
+Ejecutar el servidor:
+bash
+npm run dev
+
+🔗 Enlaces relacionados
+🌐 Aplicación web
+💻 Repositorio Frontend
+⚙️ Repositorio Backend
+🎓 Información académica
+Detalle	Información
+Materia	TAW-251e Desarrollo WEB Backend
+Proyecto	Daemon Fitness
+Estudiante	Avilés Loza Michelle Jeicy
+
+<p align="center">
+<b>DAEMON FITNESS</b><br/>
+<i>Gestión inteligente para el mundo fitness.</i>
+</p>
+
 <p align="center">
   <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
 </p>

@@ -1,4 +1,15 @@
 🏋️ DAEMON FITNESS | BACKEND
+🎓 Información académica
+
+Materia	TAW-251e Desarrollo WEB Backend
+
+Detalle	Información
+
+Proyecto	Daemon Fitness
+
+Estudiante	Avilés Loza Michelle Jeicy
+
+
 
 <p align="center">
 <img src="https://img.shields.io/badge/BACKEND-API%20REST-2563EB?style=for-the-badge" />
@@ -50,11 +61,6 @@ npm run dev
 🌐 Aplicación web
 💻 Repositorio Frontend
 ⚙️ Repositorio Backend
-🎓 Información académica
-Detalle	Información
-Materia	TAW-251e Desarrollo WEB Backend
-Proyecto	Daemon Fitness
-Estudiante	Avilés Loza Michelle Jeicy
 
 <p align="center">
 <b>DAEMON FITNESS</b><br/>

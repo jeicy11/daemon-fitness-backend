@@ -10,6 +10,7 @@ import { LoginDto } from './dto/login.dto';
 import { ForgotPasswordDto } from './dto/forgot-password.dto';
 import { ResetPasswordDto } from './dto/reset-password.dto';
 import { evaluarFortalezaClave } from '../common/password-strength.util';
+import { ConfigService } from '@nestjs/config';
 
 const MAX_INTENTOS = 3;
 const MINUTOS_BLOQUEO = 5;
@@ -23,6 +24,7 @@ export class AuthService {
     private readonly logAccesoService: LogAccesoService,
     private readonly captchaService: CaptchaService,
     private readonly mailService: MailService,
+    private readonly config: ConfigService,
   ) {}
 
   async login(dto: LoginDto, ip: string, navegador: string) {
@@ -114,7 +116,9 @@ export class AuthService {
     usuario.resetTokenExpira = new Date(Date.now() + HORAS_VIGENCIA_RESET * 3600000);
     await this.usuarioService.save(usuario);
 
-    const urlReset = `http://localhost:5173/restablecer-clave?token=${tokenPlano}`;
+    const baseUrl = this.config.get<string>('FRONTEND_URL') ?? 'http://localhost:5173';
+    const urlReset = `${baseUrl}/restablecer-clave?token=${tokenPlano}`;
+
     await this.mailService.enviarCorreoRecuperacion(dto.email, urlReset);
 
     return { message: mensaje };

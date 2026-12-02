@@ -116,7 +116,7 @@ export class AuthService {
     usuario.resetTokenExpira = new Date(Date.now() + HORAS_VIGENCIA_RESET * 3600000);
     await this.usuarioService.save(usuario);
 
-    const baseUrl = this.config.get<string>('FRONTEND_URL') ?? 'https://daemon-fitness-frontend.vercel.app';
+    const baseUrl = this.config.get<string>('FRONTEND_URL') ?? 'http://localhost:5173';
     const urlReset = `${baseUrl}/restablecer-clave?token=${tokenPlano}`;
 
     await this.mailService.enviarCorreoRecuperacion(dto.email, urlReset);
